@@ -3,110 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vidia • Manual Oficial de Numerología Pitagórica Integral</title>
-  
+  <title>Manual Vidia de Numerología Pitagórica • Índice General</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Estilos integrados de respaldo para asegurar visualización impecable en vista previa -->
-  <style>
-    :root {
-      --vidia-primary: #4338ca;
-      --vidia-primary-dark: #312e81;
-      --vidia-primary-light: #e0e7ff;
-      --vidia-accent: #7c3aed;
-      --vidia-slate-900: #0f172a;
-      --vidia-slate-800: #1e293b;
-      --vidia-slate-700: #334155;
-      --vidia-slate-600: #475569;
-      --vidia-slate-500: #64748b;
-      --vidia-slate-200: #e2e8f0;
-      --vidia-slate-100: #f1f5f9;
-      --vidia-slate-50: #f8fafc;
-      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --font-serif: 'Lora', Georgia, serif;
-      --font-mono: 'JetBrains Mono', monospace;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { font-size: 16px; scroll-behavior: smooth; }
-    body { font-family: var(--font-sans); background-color: #f8fafc; color: var(--vidia-slate-800); line-height: 1.75; overflow-x: visible; }
-    
-    /* Cabecera */
-    .global-header { position: -webkit-sticky; position: sticky; top: 0; left: 0; right: 0; width: 100%; z-index: 1000; background-color: rgba(15, 23, 42, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(51, 65, 85, 0.7); padding: 0.75rem 1.5rem; }
-    .header-container { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
-    .brand-wrapper { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: inherit; }
-    .brand-icon { width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg, #4338ca 0%, #7c3aed 100%); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
-    .brand-title { font-size: 0.95rem; font-weight: 700; color: #f8fafc; line-height: 1.2; }
-    .brand-badge { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 8px; border-radius: 4px; background: rgba(99, 102, 241, 0.2); color: #c7d2fe; border: 1px solid rgba(199, 210, 254, 0.25); }
-    .nav-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
-    .btn-nav { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; font-weight: 600; padding: 0.45rem 0.85rem; border-radius: 6px; text-decoration: none; border: 1px solid #334155; background-color: rgba(255, 255, 255, 0.07); color: #f1f5f9; cursor: pointer; transition: all 0.2s; }
-    .btn-nav:hover { background-color: rgba(255, 255, 255, 0.16); border-color: #818cf8; color: #fff; }
-    .btn-nav-primary { background: linear-gradient(135deg, #4338ca 0%, #6d28d9 100%); color: #fff; border: 1px solid rgba(255, 255, 255, 0.15); }
-
-    /* Contenedor Principal */
-    .main-wrapper { max-width: 960px; margin: 2.5rem auto 4rem auto; padding: 0 1.25rem; }
-    .document-sheet { background-color: #ffffff; border: 1px solid var(--vidia-slate-200); border-radius: 12px; padding: 3rem 2.5rem; box-shadow: 0 4px 15px -3px rgba(15, 23, 42, 0.04); }
-    
-    /* Portada */
-    .hero-cover { text-align: center; padding: 2.5rem 1rem; border-bottom: 2px solid var(--vidia-slate-200); }
-    .hero-tag { display: inline-block; font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; padding: 6px 14px; border-radius: 9999px; background: var(--vidia-primary-light); color: var(--vidia-primary); border: 1px solid #c7d2fe; margin-bottom: 1.25rem; }
-    .hero-title { font-family: 'Cinzel', serif; font-size: 2.4rem; font-weight: 800; color: var(--vidia-slate-900); line-height: 1.15; margin-bottom: 0.75rem; }
-    .hero-subtitle { font-size: 1.15rem; font-weight: 600; color: var(--vidia-primary); margin-bottom: 1.5rem; }
-    .hero-image-box { margin: 1.5rem auto; }
-    .hero-author { font-size: 0.92rem; color: var(--vidia-slate-500); margin-top: 1.5rem; }
-
-    /* Textos y Citas */
-    blockquote.quote-box { margin: 1.75rem 0; padding: 1.25rem 1.5rem; background-color: var(--vidia-slate-50); border-left: 3px solid var(--vidia-accent); font-family: var(--font-serif); font-style: italic; font-size: 1.05rem; color: var(--vidia-slate-800); border-radius: 0 6px 6px 0; }
-    .section-heading { font-size: 1.5rem; font-weight: 800; color: var(--vidia-slate-900); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--vidia-slate-200); }
-    .sub-heading { font-size: 1.25rem; font-weight: 700; color: var(--vidia-slate-900); margin-bottom: 0.85rem; }
-    p { margin-bottom: 1.15rem; color: var(--vidia-slate-700); }
-
-    /* Panel Impresión */
-    .print-panel { background: #ffffff; border: 2px solid var(--vidia-primary-light); border-radius: 12px; padding: 1.5rem; margin: 2.5rem 0 3rem 0; }
-    .print-panel-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
-    .print-panel-title { font-size: 1.05rem; font-weight: 800; color: var(--vidia-slate-900); display: flex; align-items: center; gap: 0.5rem; }
-    .print-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-    .btn-print-full { background: var(--vidia-primary); color: #fff; padding: 0.65rem 1.25rem; border-radius: 8px; font-weight: 700; font-size: 0.88rem; border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem; }
-    .btn-print-outline { background: #fff; color: var(--vidia-slate-700); border: 1px solid #cbd5e1; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 600; font-size: 0.85rem; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem; }
-
-    /* Tarjetas de Módulos */
-    .modules-grid { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.5rem; }
-    .module-card { background: #ffffff; border: 2px solid var(--vidia-primary); border-radius: 12px; padding: 1.75rem 2rem; box-shadow: 0 4px 16px rgba(67, 56, 202, 0.06); display: flex; flex-direction: column; gap: 0.75rem; }
-    .module-card-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
-    .module-card-num { font-family: var(--font-mono); font-weight: 800; font-size: 0.82rem; color: var(--vidia-primary); letter-spacing: 0.08em; }
-    .badge-tag { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.05em; background-color: #ede9fe; color: #6d28d9; border: 1px solid #ddd6fe; }
-    .module-card-title { font-size: 1.3rem; font-weight: 800; color: var(--vidia-slate-900); line-height: 1.3; }
-    .module-card-desc { font-size: 0.95rem; color: var(--vidia-slate-600); line-height: 1.6; margin-bottom: 0; }
-    .module-card-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; border-top: 1px solid var(--vidia-slate-100); padding-top: 1rem; margin-top: 0.5rem; gap: 0.75rem; }
-    .topics-pill { font-size: 0.78rem; font-weight: 600; color: var(--vidia-slate-500); }
-    .btn-read { padding: 0.5rem 1rem; border-radius: 6px; background: var(--vidia-primary); color: #ffffff; text-decoration: none; font-weight: 700; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 0.35rem; }
-    .btn-read:hover { background: var(--vidia-primary-dark); }
-
-    /* Pie de Página */
-    .global-footer { background-color: #0f172a; border-top: 1px solid #1e293b; padding: 2.5rem 1.5rem; color: #94a8b8; font-size: 0.85rem; margin-top: 4rem; }
-    .footer-container { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.25rem; }
-    .footer-top, .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
-    .footer-brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 700; color: #f8fafc; }
-    .footer-bottom { border-top: 1px solid #1e293b; padding-top: 1.25rem; }
-    .footer-bottom a, .btn-back-top { color: #818cf8; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem; }
-
-    @media (max-width: 640px) {
-      .document-sheet { padding: 1.75rem 1.25rem; }
-      .hero-title { font-size: 1.85rem; }
-      .module-card { padding: 1.25rem; }
-    }
-    @media print { .no-print { display: none !important; } .document-sheet { border: none; box-shadow: none; padding: 0; } }
-  </style>
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
-  <!-- CABECERA GLOBAL -->
+  <!-- CABECERA GLOBAL STICKY OSCURA -->
   <header class="global-header no-print">
     <div class="header-container">
-      <a href="index.html" class="brand-wrapper" title="Portada Vidia">
+      <a href="#indice-general" class="brand-wrapper" title="Ir al índice general">
         <div class="brand-icon">V</div>
         <div>
           <div class="brand-title">Vidia Numerología</div>
@@ -114,102 +24,100 @@
         </div>
       </a>
 
-      <nav class="nav-buttons" aria-label="Navegación general">
-        <a href="https://vidia-portal.vercel.app/" class="btn-nav" title="Ir a la App Web" target="_blank" rel="noopener">
+      <nav class="nav-buttons" aria-label="Navegación principal del manual">
+        <a href="https://vidia-portal.vercel.app/" class="btn-nav" title="Ir a la App Web principal" target="_blank" rel="noopener">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           <span>Ir a la App Web</span>
         </a>
 
-        <a href="#indice-general" class="btn-nav" title="Ver el índice de módulos">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+        <a href="#indice-general" class="btn-nav" title="Ir al Índice General">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
           <span>Índice</span>
         </a>
 
-        <button onclick="window.print()" class="btn-nav btn-nav-primary" title="Imprimir libro completo">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <button onclick="window.print()" class="btn-nav btn-nav-primary" title="Imprimir o Guardar como PDF">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           <span>Imprimir Libro Completo</span>
         </button>
       </nav>
     </div>
   </header>
 
-  <!-- LIENZO BLANCO EDITORIAL -->
+  <!-- CONTENEDOR EDITORIAL -->
   <main class="main-wrapper">
-    <article class="document-sheet">
+    <article class="document-sheet" id="top">
 
-      <!-- PORTADA DEL LIBRO -->
-      <section class="hero-cover">
-        <span class="hero-tag">Manual Oficial Teórico y Metodológico</span>
+      <!-- PORTADA DEL LIBRO (CENTRADA, CON IMAGEN Y BLOQUE DE LINAJE) -->
+      <header class="hero-cover">
+        <span class="hero-tag">MANUAL OFICIAL TEÓRICO Y METODOLÓGICO</span>
         <h1 class="hero-title">MANUAL VIDIA DE NUMEROLOGÍA PITAGÓRICA</h1>
         <p class="hero-subtitle">La Arquitectura Matemática del Ser y la Dinámica de los Ciclos Vitales</p>
-        
-        <!-- CONTENEDOR DE LA IMAGEN DE LA MATRIZ CON FALLBACK -->
-        <div class="hero-image-box">
-          <img 
-            src="sistema_ciclico.jpg" 
-            alt="Matriz de los 9 Arquetipos • Vidia" 
-            class="hero-matrix-img" 
-            style="max-width: 380px; width: 100%; height: auto; margin: 0 auto; display: block; border-radius: 12px;"
-            onerror="this.onerror=null; this.src='https://placehold.co/380x240/ede9fe/4338ca?text=Matriz+Pitag%C3%B3rica+Vidia';"
-          >
+
+        <figure class="hero-image-box">
+          <img src="sistema_ciclico.jpg?v=4" alt="Matriz de los 9 Arquetipos - Método Vidia" class="hero-matrix-img" style="max-width: 480px; width: 100%; height: auto; margin: 0 auto; display: block;">
+        </figure>
+
+        <!-- SELLO EDITORIAL DE LINAJE METODOLÓGICO -->
+        <div class="lineage-panel">
+          <span class="lineage-eyebrow">Fundamentación y Linaje Metodológico</span>
+          <p class="lineage-text">
+            <strong>Vertiente pitagórica</strong> —de la proporción acústica de <strong>Pitágoras</strong> a las bases de <strong>Sarah Joanna Dennis</strong> (<em>L. Dow Balliett</em>) y la validación clínica de la <strong>Dra. Juno Jordan</strong> en el <strong>Instituto de Investigación Numérica de California</strong> (<em>California Institute of Numerical Research</em>).
+          </p>
+          <div class="lineage-seal">
+            <span class="lineage-seal-dot" aria-hidden="true"></span>
+            <span>Edición y método estandarizado por Vidia.</span>
+          </div>
         </div>
+      </header>
 
-        <p class="hero-author">
-          Basado en las investigaciones empíricas del <strong>Instituto de Investigación Numérica de California (<em>California Institute of Numerical Research</em>)</strong><br>
-          (Dra. Juno Jordan &amp; Florence Campbell) &bull; Compilado y estandarizado para la plataforma <strong>Vidia</strong>
-        </p>
-      </section>
+      <!-- CITA FUNDACIONAL (SEPARADA VISUALMENTE DEL CRÉDITO DE AUTORÍA) -->
+      <blockquote class="quote-box">
+        «Los números no son símbolos mudos ni meras cantidades aritméticas; son condensadores de frecuencias vibratorias y acordes biográficos que organizan el despliegue del alma humana en el tiempo».
+        <footer style="margin-top: 0.75rem; font-family: var(--font-sans); font-style: normal; font-size: 0.88rem; font-weight: 700; color: var(--vidia-primary);">
+          — Sarah Joanna Dennis (L. Dow Balliett)
+        </footer>
+      </blockquote>
 
-      <!-- INTRODUCCIÓN Y CITA -->
-      <section style="margin: 3rem 0 2.5rem 0;">
-        <blockquote class="quote-box" style="margin: 0 0 2rem 0;">
-          «Los números no son símbolos mudos ni meras cantidades aritméticas; son condensadores de frecuencias vibratorias y acordes biográficos que organizan el despliegue del alma humana en el tiempo».
-          <cite style="display: block; margin-top: 0.5rem; font-style: normal; font-size: 0.85rem; color: var(--vidia-slate-500); font-weight: 700;">— Sarah Joanna Dennis (L. Dow Balliett)</cite>
-        </blockquote>
-
-        <h2 class="sub-heading" style="font-size: 1.35rem; margin-top: 0;">El Mapa no es el Destino; es la Partitura</h2>
+      <!-- PRESENTACIÓN -->
+      <section class="content-section">
+        <h2 class="section-heading">El Mapa no es el Destino; es la Partitura</h2>
         <p>
-          Bienvenido al <strong>Manual Vidia de Numerología Pitagórica Integral</strong>. Este compendio ha sido diseñado no como un oráculo determinista de predicciones mecánicas, sino como una <em>guía técnica de alta precisión biométrica</em>. Siguiendo la rigurosa tradición clínica desarrollada durante más de cuatro décadas en California por la Dra. Juno Jordan, cada número obtenido en una carta natal representa una fuerza funcional verificable en la conducta, los bloqueos inconscientes y las oportunidades temporales del individuo.
+          Bienvenido al <strong>Manual Vidia de Numerología Pitagórica Integral</strong>. Este compendio ha sido diseñado no como un oráculo determinista de predicciones mecánicas, sino como una <em>guía técnica de alta precisión biométrica</em>. Siguiendo la línea de Sarah Joanna Dennis y la comprobación clínica desarrollada durante más de cuatro décadas en California por la Dra. Juno Jordan, cada número obtenido en una carta natal representa una fuerza funcional verificable en la conducta, los bloqueos inconscientes y las oportunidades temporales del individuo.
         </p>
         <p>
           Tanto si abordas este manual para afinar tu autoconocimiento como si buscas profesionalizar tu consulta clínica, encontrarás un método científico estandarizado: reglas no arbitrarias para la reducción teosófica, discernimiento acústico exacto del alfabeto hispano y un modelo de integración en tres dimensiones que unifica la psicología profunda con la aritmética del tiempo.
         </p>
-      </section>
 
-      <!-- PANEL DE DESCARGA E IMPRESIÓN -->
-      <section class="print-panel no-print">
-        <div class="print-panel-header">
-          <div>
-            <div class="print-panel-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-              <span>Centro de Impresión y Descarga en PDF</span>
+        <!-- CENTRO DE IMPRESIÓN Y DESCARGA EN PDF -->
+        <div class="print-panel no-print">
+          <div class="print-panel-header">
+            <div>
+              <div class="print-panel-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                <span>Centro de Impresión y Descarga en PDF</span>
+              </div>
+              <p style="margin: 0.35rem 0 0 0; font-size: 0.9rem; color: var(--vidia-slate-600);">
+                Elige si deseas exportar el manual en su totalidad o imprimir este índice general sin gastar tinta innecesaria.
+              </p>
             </div>
-            <p style="font-size: 0.85rem; color: var(--vidia-slate-500); margin: 0.25rem 0 0 0;">
-              Elige si deseas exportar el manual en su totalidad o imprimir este índice general sin gastar tinta innecesaria.
-            </p>
-          </div>
-
-          <div class="print-actions">
-            <button onclick="window.print()" class="btn-print-outline" title="Imprimir solo la portada e índice">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span>Imprimir este Índice</span>
-            </button>
-            <button onclick="window.print()" class="btn-print-full" title="Generar versión completa de todo el libro">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-              <span>Imprimir Libro Completo (PDF)</span>
-            </button>
+            <div class="print-actions">
+              <button onclick="window.print()" class="btn-print-outline" title="Imprimir solo este índice general">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                <span>Imprimir este Índice</span>
+              </button>
+              <button onclick="window.print()" class="btn-print-full" title="Imprimir Libro Completo (PDF)">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+                <span>Imprimir Libro Completo (PDF)</span>
+              </button>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- ÍNDICE GENERAL DEL MANUAL -->
-      <section id="indice-general">
-        <h2 class="section-heading">
-          <span>Índice General de Contenidos</span>
-        </h2>
-        <p style="font-size: 0.95rem; color: var(--vidia-slate-600); margin-bottom: 2rem;">
-          Programa curricular correlativo de la formación profesional. Haz clic en cada módulo para acceder a su contenido:
-        </p>
+      <!-- ÍNDICE GENERAL DE CONTENIDOS (UNA SOLA COLUMNA) -->
+      <section id="indice-general" class="content-section">
+        <h2 class="section-heading">Índice General de Contenidos</h2>
+        <p class="section-subtext">Programa curricular correlativo de la formación profesional. Haz clic en cada módulo para acceder a su contenido:</p>
 
         <div class="modules-grid">
 
@@ -217,17 +125,15 @@
           <article class="module-card">
             <div class="module-card-top">
               <span class="module-card-num">MÓDULO I</span>
-              <span class="badge-tag">Fundamentos</span>
+              <span class="badge-tag">FUNDAMENTOS</span>
             </div>
             <h3 class="module-card-title">Filosofía Pitagórica, Historia y Acústica del Sonido</h3>
             <p class="module-card-desc">
-              De la física del monocordio de Pitágoras al legado empírico de Sarah Joanna Dennis y Juno Jordan. Anatomía de la Carta en 3 dimensiones (Coordenadas Natales, Matriz Onomástica y Dinámicas Temporales) y soberanía personal frente al determinismo.
+              De la física del monocordio de Pitágoras a las bases de Sarah Joanna Dennis y su comprobación empírica con la Dra. Juno Jordan. Anatomía de la Carta en 3 dimensiones (Coordenadas Natales, Matriz Onomástica y Dinámicas Temporales) y soberanía personal frente al determinismo.
             </p>
             <div class="module-card-footer">
-              <span class="topics-pill">&bull; El Monocordio &bull; Las 3 Dimensiones &bull; Soberanía frente al Destino</span>
-              <div class="no-print">
-                <a href="modulo-1.html" class="btn-read">Ingresar al Módulo I &rarr;</a>
-              </div>
+              <span class="topics-pill">• El Monocordio • Las 3 Dimensiones • Soberanía frente al Destino</span>
+              <a href="modulo-1.html?v=4" class="btn-read">Ingresar al Módulo I →</a>
             </div>
           </article>
 
@@ -235,17 +141,15 @@
           <article class="module-card">
             <div class="module-card-top">
               <span class="module-card-num">MÓDULO II</span>
-              <span class="badge-tag">Cálculo Integral</span>
+              <span class="badge-tag">CÁLCULO INTEGRAL</span>
             </div>
             <h3 class="module-card-title">La Matriz Alfabética y el Manual de Cálculo Integral</h3>
             <p class="module-card-desc">
               La Brújula de Preguntas Existenciales y el algoritmo de reducción en 2 fases. Conversión acústica en español (tildes, Ñ, H muda e Y). Fórmulas completas del Camino de Vida con debate sobre suma calendárica, Impulso del Alma, Personalidad, Expresión, Lección Vital, Misión, los 4 Pináculos, los 4 Desafíos y el Año Personal con el Efecto Marea.
             </p>
             <div class="module-card-footer">
-              <span class="topics-pill">&bull; Preguntas Existenciales &bull; Algoritmo 2 Fases &bull; Caso Testigo Resuelto</span>
-              <div class="no-print">
-                <a href="modulo-2.html" class="btn-read">Ingresar al Módulo II &rarr;</a>
-              </div>
+              <span class="topics-pill">• Preguntas Existenciales • Algoritmo 2 Fases • Caso Testigo Resuelto</span>
+              <a href="modulo-2.html?v=4" class="btn-read">Ingresar al Módulo II →</a>
             </div>
           </article>
 
@@ -253,17 +157,15 @@
           <article class="module-card">
             <div class="module-card-top">
               <span class="module-card-num">MÓDULO III</span>
-              <span class="badge-tag">Arquetipos</span>
+              <span class="badge-tag">ARQUETIPOS</span>
             </div>
             <h3 class="module-card-title">Los 9 Arquetipos Primordiales y su Psicología de Sombra</h3>
             <p class="module-card-desc">
               Estudio exhaustivo del 1 al 9: polaridad armónica (Luz), patrones reactivos inconscientes (Sombra) y polaridad de exceso o carencia. Cómo opera cada frecuencia en el temperamento de base, la vocación profesional y los vínculos afectivos.
             </p>
             <div class="module-card-footer">
-              <span class="topics-pill">&bull; Del 1 al 9 &bull; Polaridad Luz y Sombra &bull; Dinámica Psicológica</span>
-              <div class="no-print">
-                <a href="modulo-3.html" class="btn-read">Ingresar al Módulo III &rarr;</a>
-              </div>
+              <span class="topics-pill">• Del 1 al 9 • Polaridad Luz y Sombra • Dinámica Psicológica</span>
+              <a href="modulo-3.html?v=4" class="btn-read">Ingresar al Módulo III →</a>
             </div>
           </article>
 
@@ -271,17 +173,15 @@
           <article class="module-card">
             <div class="module-card-top">
               <span class="module-card-num">MÓDULO IV</span>
-              <span class="badge-tag">Frecuencias Mayores</span>
+              <span class="badge-tag">FRECUENCIAS MAYORES</span>
             </div>
             <h3 class="module-card-title">Números Maestros y Deudas Kármicas</h3>
             <p class="module-card-desc">
               El alto voltaje y la responsabilidad evolutiva de los Maestros 11, 22 y 33 frente al entrenamiento formativo de las cuatro Deudas Kármicas (13/4, 14/5, 16/7 y 19/1). Cómo diagnosticar la tensión interna y brindar claves prácticas de resolución.
             </p>
             <div class="module-card-footer">
-              <span class="topics-pill">&bull; Frecuencias Maestras (11, 22, 33) &bull; Las 4 Deudas Kármicas &bull; Transmutación</span>
-              <div class="no-print">
-                <a href="modulo-4.html" class="btn-read">Ingresar al Módulo IV &rarr;</a>
-              </div>
+              <span class="topics-pill">• Frecuencias Maestras (11, 22, 33) • Las 4 Deudas Kármicas • Transmutación</span>
+              <a href="modulo-4.html?v=4" class="btn-read">Ingresar al Módulo IV →</a>
             </div>
           </article>
 
@@ -289,17 +189,15 @@
           <article class="module-card">
             <div class="module-card-top">
               <span class="module-card-num">MÓDULO V</span>
-              <span class="badge-tag">Interpretación y Síntesis</span>
+              <span class="badge-tag">INTERPRETACIÓN Y SÍNTESIS</span>
             </div>
             <h3 class="module-card-title">Dinámicas de Integración, Diálogo Dimensional y Tiempo</h3>
             <p class="module-card-desc">
               El arte de tejer el mapa completo: contradicciones internas, compatibilidad armónica y tensiones entre números. Matriz de integración en 4 Cuadrantes, el Triángulo de Fuerza y la sincronía entre el Pináculo vigente y el Año Personal activo.
             </p>
             <div class="module-card-footer">
-              <span class="topics-pill">&bull; 4 Cuadrantes &bull; Triángulo de Fuerza &bull; Diálogo Dimensional</span>
-              <div class="no-print">
-                <a href="modulo-5.html" class="btn-read">Ingresar al Módulo V &rarr;</a>
-              </div>
+              <span class="topics-pill">• 4 Cuadrantes • Triángulo de Fuerza • Diálogo Dimensional</span>
+              <a href="modulo-5.html?v=4" class="btn-read">Ingresar al Módulo V →</a>
             </div>
           </article>
 
@@ -307,17 +205,15 @@
           <article class="module-card">
             <div class="module-card-top">
               <span class="module-card-num">MÓDULO VI</span>
-              <span class="badge-tag">Clínica Profesional</span>
+              <span class="badge-tag">CLÍNICA PROFESIONAL</span>
             </div>
             <h3 class="module-card-title">La Devolución Terapéutica, Sinastría y Código Ético</h3>
             <p class="module-card-desc">
               Cómo conducir una sesión de consultoría profesional sin generar sugestión ni dependencia. El protocolo clínico de devolución en 3 frases diagnósticas (Esencia, Potencial y Consigna), sinastría vincular y plantillas profesionales de Vidia.
             </p>
             <div class="module-card-footer">
-              <span class="topics-pill">&bull; Protocolo en 3 Frases &bull; Código Ético Vidia &bull; Plantillas Clínicas</span>
-              <div class="no-print">
-                <a href="modulo-6.html" class="btn-read">Ingresar al Módulo VI &rarr;</a>
-              </div>
+              <span class="topics-pill">• Protocolo en 3 Frases • Código Ético Vidia • Plantillas Clínicas</span>
+              <a href="modulo-6.html?v=4" class="btn-read">Ingresar al Módulo VI →</a>
             </div>
           </article>
 
@@ -327,7 +223,7 @@
     </article>
   </main>
 
-  <!-- PIE DE PÁGINA GLOBAL -->
+  <!-- PIE DE PÁGINA EDITORIAL GLOBAL OSCURO -->
   <footer class="global-footer">
     <div class="footer-container">
       <div class="footer-top">
@@ -339,11 +235,11 @@
       </div>
       <div class="footer-bottom">
         <div>
-          Plataforma de estudio y calculadoras oficiales: 
+          Plataforma de estudio y calculadoras oficiales:
           <a href="https://vidia-portal.vercel.app/" target="_blank" rel="noopener">https://vidia-portal.vercel.app/</a>
         </div>
         <div class="footer-links no-print">
-          <a href="#indice-general" class="btn-back-top" title="Volver al índice">
+          <a href="#indice-general" class="btn-back-top" title="Volver al Índice General">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
             <span>Volver al Índice</span>
           </a>
