@@ -1,4 +1,618 @@
-<button onclick="window.print()" class="btn-nav btn-nav-primary" title="Imprimir o Guardar este módulo completo como PDF">
-  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-  <span>Descargar PDF</span>
-</button>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MÓDULO I: Fundamentos e Historia • Vidia Numerología</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+
+  <!-- CABECERA GLOBAL STICKY OSCURA -->
+  <header class="global-header no-print">
+    <div class="header-container">
+      <a href="index.html?v=7" class="brand-wrapper" title="Volver al índice general">
+        <div class="brand-icon">V</div>
+        <div>
+          <div class="brand-title">Vidia Numerología</div>
+          <span class="brand-badge">EBOOK INTERACTIVO &amp; PDF</span>
+        </div>
+      </a>
+
+      <nav class="nav-buttons" aria-label="Navegación del curso">
+        <a href="index.html?v=7" class="btn-nav" title="Volver al índice general del manual">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Índice</span>
+        </a>
+
+        <a href="https://vidia-portal.vercel.app/" class="btn-nav" title="Ir a la App Web principal" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <span>App Vidia</span>
+        </a>
+
+        <a href="modulo-2.html?v=7" class="btn-nav" title="Ir al capítulo siguiente">
+          <span>Cap. Siguiente (Módulo II)</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </a>
+
+        <button onclick="window.print()" class="btn-nav btn-nav-primary" title="Imprimir o Guardar este módulo completo como PDF">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Descargar PDF</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENEDOR EDITORIAL -->
+  <main class="main-wrapper">
+    <article class="document-sheet" id="top">
+
+      <!-- ENCABEZADO DEL MÓDULO -->
+      <header class="module-header">
+        <div class="module-meta">
+          <span class="module-number">MÓDULO I</span>
+          <span class="badge-tag">Fundamentos</span>
+        </div>
+        <h1 class="module-title">MÓDULO I: FUNDAMENTOS E HISTORIA</h1>
+        <p class="module-subtitle">El Filósofo que no Buscaba Adivinar, sino Comprender: De Crotona al Método Vidia</p>
+
+        <div class="callout-premise">
+          <div class="callout-title">Premisa Metodológica de Vidia</div>
+          <p class="callout-text">
+            En <strong>Vidia Numerología</strong> abordamos esta disciplina lejos de cualquier dogmatismo o predicción fatalista. No buscamos adivinar el futuro, sino comprender las proporciones, ritmos y tendencias estructurales que operan en una persona a partir de los dos datos que acompañan su identidad desde el inicio: su <strong>fecha de nacimiento</strong> y su <strong>nombre completo</strong>.
+          </p>
+        </div>
+      </header>
+
+      <!-- TABLA DE CONTENIDOS -->
+      <nav id="tabla-de-contenidos" class="toc-card no-print" aria-label="Tabla de contenidos del capítulo">
+        <h2 class="toc-card-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+          Tabla de Contenidos del Capítulo
+        </h2>
+        <ul class="toc-list">
+          <li class="toc-item"><a href="#punto-1" class="toc-link"><span class="toc-num">1.</span><span>Introducción: La Matemática como Lenguaje del Cosmos</span></a></li>
+          <li class="toc-item"><a href="#punto-2" class="toc-link"><span class="toc-num">2.</span><span>Pitágoras, el Monocordio y la Tetraktys</span></a></li>
+          <li class="toc-item"><a href="#punto-3" class="toc-link"><span class="toc-num">3.</span><span>De la Acústica a la Numerología Moderna</span></a></li>
+          <li class="toc-item"><a href="#punto-4" class="toc-link"><span class="toc-num">4.</span><span>Anatomía de una Carta Numerológica Integral</span></a></li>
+          <li class="toc-item"><a href="#punto-5" class="toc-link"><span class="toc-num">5.</span><span>Las dos dimensiones troncales: una primera mirada</span></a></li>
+          <li class="toc-item"><a href="#punto-6" class="toc-link"><span class="toc-num">6.</span><span>La Alquimia del Alfabeto: vocales, consonantes y la tabla de 9 columnas</span></a></li>
+          <li class="toc-item"><a href="#punto-7" class="toc-link"><span class="toc-num">7.</span><span>Principios rectores de lectura e interpretación</span></a></li>
+          <li class="toc-item"><a href="#sintesis" class="toc-link"><span class="toc-num">•</span><span>Síntesis del Módulo</span></a></li>
+        </ul>
+      </nav>
+
+      <!-- 1. INTRODUCCIÓN -->
+      <section id="punto-1" class="content-section">
+        <h2 class="section-heading">1. Introducción: La Matemática como Lenguaje del Cosmos</h2>
+        <p>
+          Durante siglos, la idea de que los números guardan una relación profunda con la experiencia humana fue relegada al terreno del misticismo o de la simple superstición. Sin embargo, para el pensamiento antiguo —y en particular para la escuela pitagórica— el número no era únicamente una herramienta contable para medir tierras o intercambiar bienes: era el <strong>principio organizador de la realidad</strong>.
+        </p>
+        <p>
+          En <strong>Vidia Numerología</strong> abordamos esta disciplina lejos de cualquier dogmatismo o predicción fatalista. No buscamos adivinar el futuro, sino comprender las proporciones, ritmos y tendencias estructurales que operan en una persona a partir de los dos datos que acompañan su identidad desde el inicio: su <strong>fecha de nacimiento</strong> y su <strong>nombre completo</strong>.
+        </p>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. PITÁGORAS, EL MONOCORDIO Y LA TETRAKTYS -->
+      <section id="punto-2" class="content-section">
+        <h2 class="section-heading">2. Pitágoras, el Monocordio y la Tetraktys</h2>
+        <p>
+          Hacia el año 530 a.C., en la ciudad de Crotona (Magna Grecia), <strong>Pitágoras de Samos</strong> fundó una escuela filosófica donde la matemática, la geometría, la música y la astronomía formaban una unidad indivisible.
+        </p>
+        <p>
+          El hallazgo que cambió la historia de la acústica —y que constituye la raíz empírica de la numerología pitagórica— nació de un experimento sencillo con el <strong>monocordio</strong>: una caja de resonancia con una sola cuerda tensada y un puente móvil.
+        </p>
+
+        <div class="architecture-box">
+          <div class="arch-node">
+            <div class="arch-label">PROPORCIÓN 1:1</div>
+            <div class="arch-value">Nota Base</div>
+            <div class="arch-desc">Al pulsar la cuerda completa, se obtenía una nota base fundamental del sistema.</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-label">PROPORCIÓN 1:2</div>
+            <div class="arch-value">Octava Superior</div>
+            <div class="arch-desc">Al dividirla exactamente por la mitad (1:2), sonaba la <strong>octava</strong> superior.</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-label">PROPORCIÓN 2:3</div>
+            <div class="arch-value">Quinta Justa</div>
+            <div class="arch-desc">Al dividirla en dos tercios (2:3), aparecía la <strong>quinta</strong> justa.</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-label">PROPORCIÓN 3:4</div>
+            <div class="arch-value">Cuarta Justa</div>
+            <div class="arch-desc">Al dividirla en tres cuartos (3:4), surgía la <strong>cuarta</strong>.</div>
+          </div>
+        </div>
+
+        <p>
+          Por primera vez quedaba demostrado de manera verificable que la armonía sonora —algo que percibimos como belleza o emoción— responde a <strong>proporciones numéricas exactas</strong>.
+        </p>
+
+        <h3 class="sub-heading">La Tetraktys: El Mapa de la Unidad</h3>
+        <p>
+          Los pitagóricos sintetizaron esta visión en un símbolo triangular formado por diez puntos dispuestos en cuatro filas: la <strong>Tetraktys</strong> (<code>1 + 2 + 3 + 4 = 10</code>). Para ellos, esta figura contenía las cuatro proporciones musicales fundamentales y el paso progresivo desde la unidad indivisible (1) hasta la totalidad manifestada (10), que vuelve a reducirse a la unidad (<code>1 + 0 = 1</code>).
+        </p>
+
+        <figure class="hero-image-box">
+          <img src="mapa-pitagoras.jpg" alt="Mapa comparativo entre Samos y Crotona: Trayectoria de Pitágoras" class="hero-matrix-img" style="max-width: 680px; width: 100%; height: auto; margin: 0 auto; display: block;">
+          <figcaption style="margin-top: 0.65rem; font-size: 0.84rem; color: var(--vidia-slate-500); font-style: italic;">
+            Infografía Vidia: Trayectoria de Pitágoras desde la isla de Samos hasta la fundación de su escuela en Crotona (Magna Grecia / actual sur de Italia).
+          </figcaption>
+        </figure>
+
+        <div class="note-box note-box-history">
+          <div class="note-box-header">
+            <span class="badge-tag">NOTA DE LECTURA</span>
+            <h4 class="note-box-title">¿Qué heredamos directamente de Pitágoras?</h4>
+          </div>
+          <p class="note-box-text">
+            En la Antigüedad, la escuela pitagórica no utilizaba el alfabeto latino moderno ni tablas de conversión de nombres como las conocemos hoy. Lo que heredamos directamente de Pitágoras es el <strong>principio filosófico y matemático</strong>: la idea de que cada número posee una cualidad estructural específica y que las combinaciones complejas pueden reducirse a sus principios simples del 1 al 9.
+          </p>
+        </div>
+
+        <div class="note-box note-box-curiosity">
+          <div class="note-box-header">
+            <span class="badge-tag">EL «ESLABÓN PERDIDO»</span>
+            <h4 class="note-box-title">¿Qué pasó durante esos 2.500 años?</h4>
+          </div>
+          <p class="note-box-text" style="margin-bottom: 0.75rem;">
+            Entre la escuela de Crotona (c. 530 a.C.) y la sistematización moderna de la numerología a comienzos del siglo XX transcurrieron casi dos milenios y medio. ¿Cómo sobrevivió la idea de que los números son principios cualitativos y no simples cantidades? A través de tres grandes corrientes:
+          </p>
+          <ul style="margin: 0 0 0 1.25rem; color: var(--vidia-slate-700); font-size: 0.94rem; line-height: 1.68;">
+            <li style="margin-bottom: 0.45rem;"><strong>El Neoplatonismo (siglos III–VI):</strong> Filósofos como Plotino y Jámblico preservaron y expandieron la visión pitagórica del número como arquetipo del orden universal.</li>
+            <li style="margin-bottom: 0.45rem;"><strong>La Isopsefia griega y la Gematría / Cábala medieval:</strong> Prácticas que asignaban valores numéricos a las letras de los alfabetos griego y hebreo para estudiar correspondencias simbólicas en textos sagrados y filosóficos.</li>
+            <li><strong>La Matemática Renacentista (siglos XV–XVII):</strong> Pensadores como Johannes Kepler —quien escribió <em>Harmonices Mundi</em> buscando la «música de las esferas» en las órbitas planetarias— e Isaac Newton mantuvieron viva la convicción de que la naturaleza está escrita en lenguaje matemático y armónico.</li>
+          </ul>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. DE LA ACÚSTICA A LA NUMEROLOGÍA MODERNA -->
+      <section id="punto-3" class="content-section">
+        <h2 class="section-heading">3. De la Acústica a la Numerología Moderna</h2>
+        <p>
+          El puente entre el legado antiguo y la numerología contemporánea se construyó a lo largo del siglo XX gracias al trabajo riguroso de tres mujeres clave.
+        </p>
+
+        <h3 class="sub-heading">Sarah Joanna Dennis (<em>Mrs. L. Dow Balliett</em>, 1900–1920)</h3>
+        <p>
+          A principios del siglo XX, <strong>Sarah Joanna Dennis</strong> —conocida en sus publicaciones como <em>Mrs. L. Dow Balliett</em>— dio forma a la <strong>matriz pitagórica moderna</strong>. Al notar que el alfabeto latino puede organizarse en columnas decimales de base 9 (del 1 al 9), integró el estudio de la fonación (distinguiendo el rol vibratorio de las <strong>vocales</strong> frente a las <strong>consonantes</strong>), la acústica y la filosofía pitagórica.
+        </p>
+
+        <div class="note-box note-box-history">
+          <div class="note-box-header">
+            <span class="badge-tag">ACLARACIÓN TÉCNICA</span>
+            <h4 class="note-box-title">La Matriz Decimal (base 9) y la Reducción Teosófica</h4>
+          </div>
+          <p class="note-box-text">
+            La numerología moderna opera con los dígitos del 1 al 9 mediante una operación conocida como <strong>reducción teosófica</strong> (en matemática, <em>raíz digital</em> o aritmética modular en base 9): cualquier número compuesto se suma reiteradamente hasta obtener un único dígito. Por ejemplo, <code>29 → 2 + 9 = 11 → 1 + 1 = 2</code>.
+          </p>
+        </div>
+
+        <p>
+          A partir de la analogía del <strong>monocordio</strong>, Sarah también propuso la existencia de los <strong>Números Maestros (11, 22 y 33)</strong>. Así como una cuerda dividida a la mitad vibra en una octava más aguda manteniendo la misma nota fundamental, los números de dígitos repetidos operan como una «octava superior» de su dígito base (2, 4 y 6), sin perder su raíz pero con una demanda de expresión mucho mayor.
+        </p>
+
+        <h3 class="sub-heading">Dra. Julia Seton Sears (1912)</h3>
+        <p>
+          En 1912, la médica y conferencista <strong>Dra. Julia Seton Sears</strong> acuñó y difundió el término <strong><em>Numerology</em></strong> (Numerología), con la intención de dotar a esta disciplina de un nombre moderno y un marco de estudio ordenado, alejado de las prácticas adivinatorias de salón.
+        </p>
+
+        <h3 class="sub-heading">Dra. Juno Jordan (1936–1965)</h3>
+        <p>
+          Formada bajo la guía directa de Sarah Joanna Dennis desde los 14 años, la <strong>Dra. Juno Jordan</strong> llevó la sistematización al plano de la contrastación empírica. Durante más de 25 años dirigió el <em>California Institute of Numerical Research</em>, donde analizó miles de cartas junto a biografías y trayectorias reales.
+        </p>
+        <p>
+          Su aporte fundamental fue observar que los <strong>Números Maestros (11, 22 y 33)</strong> no deben interpretarse como una señal de «superioridad» ni como un destino garantizado, sino como indicadores de <strong>mayor intensidad nerviosa e impacto</strong>: sus resultados suelen ser notoriamente más altos, tanto en sus logros como en sus crisis.
+        </p>
+        <p>
+          En paralelo a su labor en California, la psicología profunda —liderada por <strong>Carl Gustav Jung</strong>— estaba popularizando el concepto de <strong>arquetipos</strong> como patrones simbólicos universales de la psique humana. El trabajo de Juno Jordan, sintetizado en su obra <em>El romance en tu nombre</em> (1965), se inscribe en esa misma corriente contemporánea: entender el número como un lenguaje simbólico y arquetípico al servicio del autoconocimiento.
+        </p>
+
+        <div class="note-box note-box-curiosity">
+          <div class="note-box-header">
+            <span class="badge-tag">NOTA METODOLÓGICA</span>
+            <h4 class="note-box-title">Sobre las letras K y V</h4>
+          </div>
+          <p class="note-box-text">
+            En el orden secuencial del alfabeto latino (de la <code>A=1</code> a la <code>Z=26</code>), la letra <strong>K</strong> ocupa la posición <strong>11</strong> y la letra <strong>V</strong> ocupa la posición <strong>22</strong>. Por este motivo, algunos manuales las mantienen sin reducir como Números Maestros (11 y 22). Sin embargo, siguiendo el criterio empírico de la Dra. Juno Jordan y el <strong>Método Vidia</strong>, en este ebook ambas letras se reducen a <strong>2</strong> (<code>1+1</code>) y <strong>4</strong> (<code>2+2</code>) para preservar la simetría de las 9 columnas de la matriz. <em>(En el Módulo II profundizaremos en la comparación técnica de ambos criterios).</em>
+          </p>
+        </div>
+
+        <figure class="hero-image-box">
+          <img src="del-monocordio-a-la-numerologia.jpg" alt="Del Monocordio de Pitágoras a la Numerología de Sarah Joanna Dennis y Juno Jordan" class="hero-matrix-img" style="max-width: 720px; width: 100%; height: auto; margin: 0 auto; display: block;">
+          <figcaption style="margin-top: 0.65rem; font-size: 0.84rem; color: var(--vidia-slate-500); font-style: italic;">
+            Figura 2: Síntesis cronológica desde el experimento del monocordio de Pitágoras hasta la consolidación empírica del Método Vidia.
+          </figcaption>
+        </figure>
+
+        <div class="no-print" style="text-align: center; margin: 1.5rem 0 0.5rem 0;">
+          <a href="del-monocordio-a-la-numerologia.pdf?v=7" target="_blank" rel="noopener" class="btn-print-full" title="Descargar lámina en alta resolución: Del Monocordio al Método Vidia">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Descargar lámina en alta resolución: Del Monocordio al Método Vidia</span>
+          </a>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. ANATOMÍA DE UNA CARTA NUMEROLÓGICA INTEGRAL -->
+      <section id="punto-4" class="content-section">
+        <h2 class="section-heading">4. Anatomía de una Carta Numerológica Integral</h2>
+        <p>
+          Antes de entrar en la práctica, conviene observar el mapa completo de una <strong>Carta Numerológica Integral</strong>. Todo el sistema se organiza en <strong>cuatro piezas</strong> complementarias que responden a preguntas distintas: tres son <strong>fijas</strong> (nos acompañan toda la vida) y una es <strong>móvil</strong> (avanza con el calendario).
+        </p>
+
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width: 22%;">Pieza</th>
+                <th style="width: 14%;">Naturaleza</th>
+                <th style="width: 24%;">Datos de Origen</th>
+                <th style="width: 40%;">Función en la Consulta</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Eje Temporal</strong></td>
+                <td>Fija</td>
+                <td>Fecha de nacimiento</td>
+                <td><strong>La Ruta de Vida</strong><br>Describe el terreno, el contexto y la dirección principal por la que transita la experiencia de una persona.</td>
+              </tr>
+              <tr>
+                <td><strong>Matriz Onomástica</strong></td>
+                <td>Fija</td>
+                <td>Nombre completo</td>
+                <td><strong>El Vehículo Humano</strong><br>Revela las herramientas, talentos, motivaciones internas y recursos con los que cuenta la persona para recorrer ese terreno.</td>
+              </tr>
+              <tr>
+                <td><strong>Fórmulas de Síntesis</strong></td>
+                <td>Fija</td>
+                <td>Fecha de nacimiento + Nombre completo</td>
+                <td><strong>El Puente</strong><br>Integra las dos dimensiones anteriores (como la Lección Vital y el Número de Misión) para mostrar cómo se articulan los talentos con la dirección de vida.</td>
+              </tr>
+              <tr>
+                <td><strong>Dinámicas Temporales</strong></td>
+                <td>Móvil</td>
+                <td>Fecha de nacimiento + Año en curso</td>
+                <td><strong>El Reloj Biográfico</strong><br>Señala los ciclos, Pináculos, Desafíos y el Año Personal que se activan en cada etapa del calendario.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-box note-box-history">
+          <div class="note-box-header">
+            <span class="badge-tag">HOJA DE RUTA</span>
+            <h4 class="note-box-title">Cómo continúa este recorrido</h4>
+          </div>
+          <p class="note-box-text">
+            En este módulo nos enfocamos en comprender la estructura general de la carta y los fundamentos conceptuales del <strong>Eje Temporal</strong> y la <strong>Matriz Onomástica</strong>. El cálculo paso a paso de cada indicador, la integración de las <strong>Fórmulas de Síntesis</strong> y el despliegue completo de las <strong>Dinámicas Temporales</strong> se desarrollan en profundidad en los módulos siguientes (<strong>Módulo II</strong> y <strong>Módulo III</strong>).
+          </p>
+        </div>
+
+        <div class="no-print" style="text-align: center; margin: 1.5rem 0 0.5rem 0;">
+          <a href="ficha-anatomia-carta-vidia.pdf?v=7" target="_blank" rel="noopener" class="btn-print-full" title="Descargar ficha de consulta: Anatomía de la Carta Numerológica">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Descargar ficha de consulta: Anatomía de la Carta Numerológica (4 piezas)</span>
+          </a>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. LAS DOS DIMENSIONES TRONCALES -->
+      <section id="punto-5" class="content-section">
+        <h2 class="section-heading">5. Las dos dimensiones troncales: una primera mirada</h2>
+        <p>
+          Antes de aprender a calcular cada valor numérico en los próximos módulos, conviene comprender con claridad <strong>qué pregunta responde</strong> cada una de las dos dimensiones base de la Carta Numerológica Integral.
+        </p>
+
+        <div class="architecture-box">
+          <div class="arch-node">
+            <div class="arch-label">DIMENSIÓN 1 • FECHA DE NACIMIENTO</div>
+            <div class="arch-value">Eje Temporal</div>
+            <div class="arch-desc">
+              Registra el instante exacto en que la persona inicia su ciclo vital en el tiempo físico. No puede modificarse, y en el análisis pitagórico representa el <strong>terreno</strong> sobre el que se desarrolla la existencia: el conjunto de aprendizajes, tendencias y escenarios que se presentan con mayor frecuencia.
+              <ul style="margin: 0.75rem 0 0 1.15rem;">
+                <li style="margin-bottom: 0.35rem;"><strong>¿Qué vino a aprender la persona?</strong> Su dirección central y las experiencias que le permiten desarrollar maestría.</li>
+                <li><strong>¿Qué etapas se propuso transitar?</strong> El despliegue progresivo de sus ciclos de maduración.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="arch-node highlight">
+            <div class="arch-label">DIMENSIÓN 2 • NOMBRE COMPLETO DE NACIMIENTO</div>
+            <div class="arch-value">Matriz Onomástica</div>
+            <div class="arch-desc">
+              Opera como una <strong>firma acústica y fonética</strong>. Al convertir cada letra a su valor correspondiente en la tabla decimal de 9 columnas (1 a 9), obtenemos el mapa del <strong>vehículo humano</strong>: los talentos, las motivaciones internas y el modo en que la persona interactúa con su entorno.
+              <ul style="margin: 0.75rem 0 0 1.15rem;">
+                <li style="margin-bottom: 0.35rem;"><strong>¿Qué talentos y capacidades trae consigo?</strong> Los recursos disponibles para responder a las demandas del terreno.</li>
+                <li style="margin-bottom: 0.35rem;"><strong>¿Cómo va a llevarlo a cabo?</strong> Su estilo de expresión, acción y toma de decisiones.</li>
+                <li><strong>¿Qué necesidades y reacciones internas tiene?</strong> El impulso profundo que sostiene sus elecciones (vocales) frente a la imagen proyectada al exterior (consonantes).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box note-box-curiosity">
+          <div class="note-box-header">
+            <span class="badge-tag">ACLARACIÓN MATEMÁTICA</span>
+            <h4 class="note-box-title">¿Por qué usamos el nombre de nacimiento y hasta dónde se extiende este principio?</h4>
+          </div>
+          <p class="note-box-text" style="margin-bottom: 0.75rem;">
+            En la numerología empírica de la Dra. Juno Jordan (<em>California Institute of Numerical Research</em>), el nombre completo original establece la frecuencia estructural de base. Sin embargo, dado que el fundamento es <strong>acústico</strong>, toda denominación que se repite con constancia genera una impronta complementaria:
+          </p>
+          <ul style="margin: 0 0 0 1.25rem; color: var(--vidia-slate-700); font-size: 0.94rem; line-height: 1.68;">
+            <li style="margin-bottom: 0.4rem;"><strong>Sobrenombres, firmas y nombres artísticos:</strong> no reemplazan la matriz original, pero actúan como una frecuencia activa adicional sobre la expresión social y cotidiana.</li>
+            <li style="margin-bottom: 0.4rem;"><strong>Negocios, marcas y proyectos:</strong> permiten observar la vocación operativa y el estilo de comunicación de un emprendimiento, siempre leídos en diálogo con la carta de su fundador y su fecha de inicio.</li>
+            <li style="margin-bottom: 0.4rem;"><strong>Lugares (casas, direcciones, terrenos, pueblos, ciudades o naciones):</strong> describen el clima o ritmo predominante de un espacio físico y de los procesos que allí se favorecen con mayor naturalidad.</li>
+            <li><strong>Mascotas:</strong> hoy integrantes plenos de la familia en muchos hogares. Su nombre puede calcularse como un estímulo sonoro afectivo y cotidiano, manteniendo la distinción metodológica frente al análisis psicológico del libre albedrío humano.</li>
+          </ul>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 6. LA ALQUIMIA DEL ALFABETO -->
+      <section id="punto-6" class="content-section">
+        <h2 class="section-heading">6. La Alquimia del Alfabeto: vocales, consonantes y la tabla de 9 columnas</h2>
+        <p>
+          Para traducir el sonido del nombre en valores medibles, el sistema pitagórico moderno —sintetizado por Sarah Joanna Dennis (<em>Mrs. L. Dow Balliett</em>)— ordena las letras del alfabeto latino en una <strong>matriz decimal de 9 columnas</strong> (1 a 9):
+        </p>
+
+        <div class="table-container">
+          <table class="data-table" style="text-align: center;">
+            <thead>
+              <tr>
+                <th style="text-align: center;">1</th>
+                <th style="text-align: center;">2</th>
+                <th style="text-align: center;">3</th>
+                <th style="text-align: center;">4</th>
+                <th style="text-align: center;">5</th>
+                <th style="text-align: center;">6</th>
+                <th style="text-align: center;">7</th>
+                <th style="text-align: center;">8</th>
+                <th style="text-align: center;">9</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="font-family: var(--font-mono); font-weight: 700; font-size: 1rem;">
+                <td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td><td>G</td><td>H</td><td>I</td>
+              </tr>
+              <tr style="font-family: var(--font-mono); font-weight: 700; font-size: 1rem;">
+                <td>J</td><td>K</td><td>L</td><td>M</td><td>N</td><td>O</td><td>P</td><td>Q</td><td>R</td>
+              </tr>
+              <tr style="font-family: var(--font-mono); font-weight: 700; font-size: 1rem;">
+                <td>S</td><td>T</td><td>U</td><td>V</td><td>W</td><td>X</td><td>Y</td><td>Z</td><td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p style="font-size: 0.9rem; font-style: italic; color: var(--vidia-slate-600);">
+          (Recordatorio metodológico: las letras <strong>K</strong> y <strong>V</strong>, aunque ocupan las posiciones 11 y 22 en el alfabeto latino, se reducen a <strong>2</strong> y <strong>4</strong> para preservar la simetría de las 9 columnas. El fundamento técnico detallado se aborda en el Módulo II).
+        </p>
+
+        <h3 class="sub-heading">La distinción fonética: vocales y consonantes</h3>
+        <p>
+          En acústica y fonación, el sonido se divide en dos componentes complementarios que Sarah Joanna Dennis trasladó al análisis psicológico:
+        </p>
+
+        <div class="architecture-box">
+          <div class="arch-node">
+            <div class="arch-label">1. EL FLUJO CONTINUO</div>
+            <div class="arch-value">Las vocales</div>
+            <div class="arch-desc">
+              Se emiten sin obstrucción en el tracto vocal. En la carta representan el <strong>mundo interior</strong>, el deseo genuino y las motivaciones que sostienen a la persona cuando nadie la observa.
+            </div>
+          </div>
+          <div class="arch-node highlight">
+            <div class="arch-label">2. LA ARTICULACIÓN</div>
+            <div class="arch-value">Las consonantes</div>
+            <div class="arch-desc">
+              Requieren la intervención de labios, dientes o lengua para dar forma al aire. Representan la <strong>estructura externa</strong>, la personalidad visible y el modo en que los demás perciben a la persona.
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box note-box-history">
+          <div class="note-box-header">
+            <span class="badge-tag">REGLA FONÉTICA</span>
+            <h4 class="note-box-title">Nota sobre la letra Y</h4>
+          </div>
+          <p class="note-box-text">
+            Su valor numérico siempre es <strong>7</strong>, pero su función (vocal o consonante) se determina según su sonido en la palabra. Cuando suena como «i» (por ejemplo, en <em>Yolanda</em> o <em>Mery</em>), se computa como <strong>vocal</strong>; cuando acompaña a otra vocal formando un sonido consonántico, se computa como <strong>consonante</strong>.
+          </p>
+        </div>
+
+        <div class="no-print" style="text-align: center; margin: 1.5rem 0 0.5rem 0;">
+          <a href="tabla-pitagorica-9-columnas-vidia.pdf?v=7" target="_blank" rel="noopener" class="btn-print-full" title="Descargar lámina imprimible: Tabla Pitagórica de 9 Columnas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Descargar lámina imprimible: Tabla Pitagórica de 9 Columnas (K, V e Y)</span>
+          </a>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 7. PRINCIPIOS RECTORES DE LECTURA E INTERPRETACIÓN -->
+      <section id="punto-7" class="content-section">
+        <h2 class="section-heading">7. Principios rectores de lectura e interpretación</h2>
+        <p>
+          Para que el análisis numerológico conserve rigor metodológico y utilidad práctica, todo el recorrido de este manual se sostiene sobre tres criterios:
+        </p>
+
+        <div class="architecture-box">
+          <div class="arch-node">
+            <div class="arch-label">CRITERIO 1</div>
+            <div class="arch-value">Los números son mapas, no sentencias</div>
+            <div class="arch-desc">
+              No describen un destino fijo ni limitan la libertad individual. Señalan tendencias, recursos y puntos de fricción para que la persona pueda elegir con mayor consciencia.
+            </div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-label">CRITERIO 2</div>
+            <div class="arch-value">Integralidad antes que fragmentos aislados</div>
+            <div class="arch-desc">
+              Un solo número nunca define a una persona. El sentido real emerge cuando se observa cómo dialogan las distintas piezas de la carta entre sí.
+            </div>
+          </div>
+          <div class="arch-node highlight">
+            <div class="arch-label">CRITERIO 3</div>
+            <div class="arch-value">Precisión en las reducciones</div>
+            <div class="arch-desc">
+              Los <strong>Números Maestros (11, 22 y 33)</strong> no se reducen a un solo dígito (ni siquiera en sumas intermedias), porque su frecuencia opera en una octava de mayor intensidad y exigencia.
+            </div>
+          </div>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SÍNTESIS DEL MÓDULO -->
+      <section id="sintesis" class="content-section">
+        <div class="summary-box">
+          <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.5rem;">
+            <span class="badge-tag" style="background: #ede9fe; color: #6d28d9;">REPASO EDITORIAL</span>
+            <h4 class="summary-title" style="margin: 0;">Síntesis del Módulo</h4>
+          </div>
+
+          <div class="summary-grid">
+            <div class="summary-col">
+              <h5>1. ORIGEN EMPÍRICO E HISTÓRICO</h5>
+              <p>
+                La numerología pitagórica contemporánea nace de la observación de proporciones matemáticas y acústicas (del monocordio de Pitágoras a la matriz de 9 columnas de Sarah Joanna Dennis y la contrastación empírica de la Dra. Juno Jordan).
+              </p>
+            </div>
+
+            <div class="summary-col">
+              <h5>2. EL PUENTE HISTÓRICO</h5>
+              <p>
+                Durante los 2.500 años previos al siglo XX, la noción de los números como principios cualitativos sobrevivió a través del neoplatonismo, la <em>isopsefia</em>, la <em>gematría</em> y la matemática armónica del Renacimiento.
+              </p>
+            </div>
+
+            <div class="summary-col">
+              <h5>3. ANATOMÍA COMPLETA EN 4 PIEZAS</h5>
+              <p>
+                Una Carta Numerológica Integral articula el <strong>Eje Temporal</strong> (fijo), la <strong>Matriz Onomástica</strong> (fija), las <strong>Fórmulas de Síntesis</strong> (fijas) y las <strong>Dinámicas Temporales</strong> (móviles).
+              </p>
+            </div>
+
+            <div class="summary-col">
+              <h5>4. LECTURA NO DETERMINISTA</h5>
+              <p>
+                El sistema no predice el futuro; ofrece un lenguaje simbólico y arquetípico para comprender el terreno vital, los talentos disponibles y las áreas de aprendizaje.
+              </p>
+            </div>
+
+            <div class="summary-col">
+              <h5>5. PRÓXIMO PASO</h5>
+              <p>
+                En el <strong>Módulo II</strong> comenzaremos con el cálculo paso a paso del Eje Temporal, la Matriz Onomástica y las Fórmulas de Síntesis.
+              </p>
+            </div>
+          </div>
+
+          <div class="no-print" style="text-align: center; margin-top: 2rem;">
+            <a href="sintesis-modulo-1-vidia.pdf?v=7" target="_blank" rel="noopener" class="btn-print-full" title="Descargar resumen: Síntesis y Principios Rectores del Módulo I">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Descargar resumen: Síntesis y Principios Rectores del Módulo I</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- BLOQUE COMERCIAL / PUENTE AL MÓDULO II -->
+        <div class="commercial-box no-print">
+          <span class="commercial-badge">PRÓXIMO PASO</span>
+          <h3 class="commercial-title">Módulo II: La Matriz Alfabética y el Manual de Cálculo Integral</h3>
+          <p class="commercial-desc">
+            Ya comprendes el origen acústico de la numerología pitagórica, su evolución histórica y la estructura de las cuatro piezas de una Carta Numerológica Integral.
+          </p>
+          <p class="commercial-desc">
+            En el <strong>Módulo II</strong> pasaremos a la práctica completa: el cálculo paso a paso del Eje Temporal, la Matriz Onomástica y las Fórmulas de Síntesis.
+          </p>
+
+          <a href="modulo-2.html?v=7" class="btn-checkout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            <span>Ingresar al Módulo II →</span>
+          </a>
+        </div>
+
+        <div class="section-footer-nav no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-toc">
+            <span>^ Subir a la Tabla de Contenidos</span>
+          </a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- PIE DE PÁGINA EDITORIAL GLOBAL OSCURO -->
+  <footer class="global-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-icon" style="width: 26px; height: 26px; font-size: 0.85rem; border-radius: 6px;">V</div>
+          <span>Sistema Vidia • Formación Profesional en Numerología Pitagórica</span>
+        </div>
+        <div style="font-size: 0.8rem; color: #cbd5e1;">Manual Oficial del Estudiante • Módulo I</div>
+      </div>
+      <div class="footer-bottom">
+        <div>
+          Plataforma de estudio y calculadoras oficiales:
+          <a href="https://vidia-portal.vercel.app/" target="_blank" rel="noopener">https://vidia-portal.vercel.app/</a>
+        </div>
+        <div class="footer-links no-print">
+          <a href="#tabla-de-contenidos" class="btn-back-top" title="Volver al índice del módulo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+            <span>Volver arriba</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
